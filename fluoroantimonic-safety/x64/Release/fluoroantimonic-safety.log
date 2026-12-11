@@ -1,0 +1,2 @@
+﻿LINK : error LNK2001: unresolved external symbol mainCRTStartup
+C:\Users\jerem\source\repos\fluoroantimonic-safety\x64\Release\fluoroantimonic-safety.exe : fatal error LNK1120: 1 unresolved externals
